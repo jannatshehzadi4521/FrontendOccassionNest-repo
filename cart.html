@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>OccasionNest — Cart</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">OccasionNest</a>
+    </div>
+  </nav>
+
+  <main class="py-4">
+    <div class="container">
+      <h3>Your Wishlist</h3>
+      <div id="wishlistArea" class="mb-4">
+        <!-- injected -->
+      </div>
+
+      <h3>Your Cart</h3>
+      <div id="cartArea" class="mb-3">
+        <!-- injected -->
+      </div>
+
+      <div class="d-flex justify-content-between align-items-center">
+        <div class="fw-bold">Total: $<span id="cartTotal">0</span></div>
+        <div>
+          <a class="btn btn-outline-secondary" href="events.html">Continue Shopping</a>
+          <a class="btn btn-primary" id="goCheckout" href="checkout.html">Proceed to Checkout</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
